@@ -1,0 +1,539 @@
+{
+ "razorpay-harshil": {
+  "address": "h***@razorpay.com",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)",
+   "also accepted: first.last (aliases)"
+  ],
+  "pattern": "first"
+ },
+ "razorpay-shashank": {
+  "address": "s***@razorpay.com",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)",
+   "also accepted: first.last (aliases)"
+  ],
+  "pattern": "first"
+ },
+ "zerodha-nithin": {
+  "address": "n***@zerodha.com",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)"
+  ],
+  "pattern": "first"
+ },
+ "zerodha-nikhil": {
+  "address": "n***@zerodha.com",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)",
+   "also accepted: first.last (aliases)"
+  ],
+  "pattern": "first"
+ },
+ "groww-lalit": {
+  "address": "l***@groww.in",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)",
+   "also accepted: first.last (aliases)"
+  ],
+  "pattern": "first"
+ },
+ "groww-harsh": {
+  "address": "h***@groww.in",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)",
+   "also accepted: first.last (aliases)"
+  ],
+  "pattern": "first"
+ },
+ "groww-neeraj": {
+  "address": "n***@groww.in",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)"
+  ],
+  "pattern": "first.last"
+ },
+ "groww-ishan": {
+  "address": "i***@groww.in",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)",
+   "also accepted: first.last (aliases)"
+  ],
+  "pattern": "first"
+ },
+ "juspay-vimal": {
+  "address": "v***@juspay.in",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)",
+   "also accepted: first.last (aliases)"
+  ],
+  "pattern": "first"
+ },
+ "juspay-sheetal": {
+  "address": "s***@juspay.in",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)"
+  ],
+  "pattern": "first"
+ },
+ "cashfree-akash": {
+  "address": "a***@cashfree.com",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)"
+  ],
+  "pattern": "first"
+ },
+ "cashfree-reeju": {
+  "address": "r***@cashfree.com",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)"
+  ],
+  "pattern": "first"
+ },
+ "smallcase-vasanth": {
+  "address": "v***@smallcase.com",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)"
+  ],
+  "pattern": "first"
+ },
+ "smallcase-rohan": {
+  "address": "r***@smallcase.com",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)",
+   "also accepted: first.last (aliases)"
+  ],
+  "pattern": "first"
+ },
+ "hasura-tanmai": {
+  "address": "t***@hasura.io",
+  "status": "likely",
+  "evidence": [
+   "mail provider: google",
+   "catch-all domain: the server accepts any address, so none can be confirmed",
+   "guess uses the most common pattern among verified founders (32 of 33 use 'first')"
+  ],
+  "pattern": "first"
+ },
+ "hasura-rajoshi": {
+  "address": "r***@hasura.io",
+  "status": "likely",
+  "evidence": [
+   "mail provider: google",
+   "catch-all domain: the server accepts any address, so none can be confirmed",
+   "guess uses the most common pattern among verified founders (32 of 33 use 'first')"
+  ],
+  "pattern": "first"
+ },
+ "atlan-prukalpa": {
+  "address": "p***@atlan.com",
+  "status": "likely",
+  "evidence": [
+   "mail provider: google",
+   "catch-all domain: the server accepts any address, so none can be confirmed",
+   "guess uses the most common pattern among verified founders (32 of 33 use 'first')"
+  ],
+  "pattern": "first"
+ },
+ "atlan-varun": {
+  "address": "v***@atlan.com",
+  "status": "likely",
+  "evidence": [
+   "mail provider: google",
+   "catch-all domain: the server accepts any address, so none can be confirmed",
+   "guess uses the most common pattern among verified founders (32 of 33 use 'first')"
+  ],
+  "pattern": "first"
+ },
+ "sarvam-vivek": {
+  "address": "v***@sarvam.ai",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)"
+  ],
+  "pattern": "first"
+ },
+ "sarvam-pratyush": {
+  "address": "p***@sarvam.ai",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)",
+   "also accepted: first.last (aliases)"
+  ],
+  "pattern": "first"
+ },
+ "scaler-anshuman": {
+  "address": "a***@scaler.com",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)"
+  ],
+  "pattern": "first"
+ },
+ "scaler-abhimanyu": {
+  "address": "a***@scaler.com",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)"
+  ],
+  "pattern": "first"
+ },
+ "apna-nirmit": {
+  "address": "n***@apna.co",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)",
+   "also accepted: firstlast (aliases)"
+  ],
+  "pattern": "first"
+ },
+ "pixxel-awais": {
+  "address": "a***@pixxel.space",
+  "status": "likely",
+  "evidence": [
+   "mail provider: google",
+   "catch-all domain: the server accepts any address, so none can be confirmed",
+   "guess uses the most common pattern among verified founders (32 of 33 use 'first')"
+  ],
+  "pattern": "first"
+ },
+ "pixxel-kshitij": {
+  "address": "k***@pixxel.space",
+  "status": "likely",
+  "evidence": [
+   "mail provider: google",
+   "catch-all domain: the server accepts any address, so none can be confirmed",
+   "guess uses the most common pattern among verified founders (32 of 33 use 'first')"
+  ],
+  "pattern": "first"
+ },
+ "skyroot-pawan": {
+  "address": "p***@skyroot.in",
+  "status": "unverified",
+  "evidence": [
+   "mail provider: other",
+   "connection failed mid-run: not counted as a rejection"
+  ],
+  "pattern": "first"
+ },
+ "skyroot-naga": {
+  "address": "n***@skyroot.in",
+  "status": "unverified",
+  "evidence": [
+   "mail provider: other",
+   "connection failed mid-run: not counted as a rejection"
+  ],
+  "pattern": "first"
+ },
+ "agnikul-srinath": {
+  "address": "s***@agnikul.in",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)"
+  ],
+  "pattern": "first"
+ },
+ "agnikul-moin": {
+  "address": "m***@agnikul.in",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)"
+  ],
+  "pattern": "first"
+ },
+ "ather-tarun": {
+  "address": "t***@atherenergy.com",
+  "status": "likely",
+  "evidence": [
+   "mail provider: google",
+   "catch-all domain: the server accepts any address, so none can be confirmed",
+   "guess uses the most common pattern among verified founders (32 of 33 use 'first')"
+  ],
+  "pattern": "first"
+ },
+ "ather-swapnil": {
+  "address": "s***@atherenergy.com",
+  "status": "likely",
+  "evidence": [
+   "mail provider: google",
+   "catch-all domain: the server accepts any address, so none can be confirmed",
+   "guess uses the most common pattern among verified founders (32 of 33 use 'first')"
+  ],
+  "pattern": "first"
+ },
+ "log9-akshay": {
+  "address": "a***@log9materials.com",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)"
+  ],
+  "pattern": "first"
+ },
+ "log9-pankaj": {
+  "address": "p***@log9materials.com",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)"
+  ],
+  "pattern": "first"
+ },
+ "innovaccer-abhinav": {
+  "address": "a***@innovaccer.com",
+  "status": "unverified",
+  "evidence": [
+   "mail provider: other",
+   "server rejected all 6 patterns: the founder may use a different address"
+  ],
+  "pattern": "first"
+ },
+ "innovaccer-kanav": {
+  "address": "k***@innovaccer.com",
+  "status": "unverified",
+  "evidence": [
+   "mail provider: other",
+   "server rejected all 6 patterns: the founder may use a different address"
+  ],
+  "pattern": "first"
+ },
+ "innovaccer-sandeep": {
+  "address": "s***@innovaccer.com",
+  "status": "unverified",
+  "evidence": [
+   "mail provider: other",
+   "server rejected all 6 patterns: the founder may use a different address"
+  ],
+  "pattern": "first"
+ },
+ "pristyn-harsimarbir": {
+  "address": "h***@pristyncare.com",
+  "status": "likely",
+  "evidence": [
+   "mail provider: google",
+   "catch-all domain: the server accepts any address, so none can be confirmed",
+   "guess uses the most common pattern among verified founders (32 of 33 use 'first')"
+  ],
+  "pattern": "first"
+ },
+ "pristyn-garima": {
+  "address": "g***@pristyncare.com",
+  "status": "likely",
+  "evidence": [
+   "mail provider: google",
+   "catch-all domain: the server accepts any address, so none can be confirmed",
+   "guess uses the most common pattern among verified founders (32 of 33 use 'first')"
+  ],
+  "pattern": "first"
+ },
+ "pristyn-vaibhav": {
+  "address": "v***@pristyncare.com",
+  "status": "likely",
+  "evidence": [
+   "mail provider: google",
+   "catch-all domain: the server accepts any address, so none can be confirmed",
+   "guess uses the most common pattern among verified founders (32 of 33 use 'first')"
+  ],
+  "pattern": "first"
+ },
+ "pw-alakh": {
+  "address": "a***@pw.live",
+  "status": "likely",
+  "evidence": [
+   "mail provider: google",
+   "catch-all domain: the server accepts any address, so none can be confirmed",
+   "guess uses the most common pattern among verified founders (32 of 33 use 'first')"
+  ],
+  "pattern": "first"
+ },
+ "pw-prateek": {
+  "address": "p***@pw.live",
+  "status": "likely",
+  "evidence": [
+   "mail provider: google",
+   "catch-all domain: the server accepts any address, so none can be confirmed",
+   "guess uses the most common pattern among verified founders (32 of 33 use 'first')"
+  ],
+  "pattern": "first"
+ },
+ "cuemath-manan": {
+  "address": "m***@cuemath.com",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)",
+   "also accepted: firstlast (aliases)"
+  ],
+  "pattern": "first"
+ },
+ "internshala-sarvesh": {
+  "address": "s***@internshala.com",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)"
+  ],
+  "pattern": "first"
+ },
+ "zepto-aadit": {
+  "address": "a***@zeptonow.com",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)",
+   "also accepted: first.last (aliases)"
+  ],
+  "pattern": "first"
+ },
+ "zepto-kaivalya": {
+  "address": "k***@zeptonow.com",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)",
+   "also accepted: flast (aliases)"
+  ],
+  "pattern": "first"
+ },
+ "meesho-vidit": {
+  "address": "v***@meesho.com",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)",
+   "also accepted: first.last (aliases)"
+  ],
+  "pattern": "first"
+ },
+ "meesho-sanjeev": {
+  "address": "s***@meesho.com",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)",
+   "also accepted: firstlast (aliases)"
+  ],
+  "pattern": "first"
+ },
+ "wholetruth-shashank": {
+  "address": "s***@thewholetruthfoods.com",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)"
+  ],
+  "pattern": "first"
+ },
+ "wakefit-ankit": {
+  "address": "a***@wakefit.co",
+  "status": "likely",
+  "evidence": [
+   "mail provider: google",
+   "catch-all domain: the server accepts any address, so none can be confirmed",
+   "guess uses the most common pattern among verified founders (32 of 33 use 'first')"
+  ],
+  "pattern": "first"
+ },
+ "wakefit-chaitanya": {
+  "address": "c***@wakefit.co",
+  "status": "likely",
+  "evidence": [
+   "mail provider: google",
+   "catch-all domain: the server accepts any address, so none can be confirmed",
+   "guess uses the most common pattern among verified founders (32 of 33 use 'first')"
+  ],
+  "pattern": "first"
+ },
+ "licious-abhay": {
+  "address": "a***@licious.in",
+  "status": "likely",
+  "evidence": [
+   "mail provider: google",
+   "catch-all domain: the server accepts any address, so none can be confirmed",
+   "guess uses the most common pattern among verified founders (32 of 33 use 'first')"
+  ],
+  "pattern": "first"
+ },
+ "licious-vivek": {
+  "address": "v***@licious.in",
+  "status": "likely",
+  "evidence": [
+   "mail provider: google",
+   "catch-all domain: the server accepts any address, so none can be confirmed",
+   "guess uses the most common pattern among verified founders (32 of 33 use 'first')"
+  ],
+  "pattern": "first"
+ },
+ "mamaearth-varun": {
+  "address": "v***@mamaearth.in",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)"
+  ],
+  "pattern": "first"
+ },
+ "mamaearth-ghazal": {
+  "address": "g***@mamaearth.in",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)"
+  ],
+  "pattern": "first"
+ },
+ "lenskart-peyush": {
+  "address": "p***@lenskart.com",
+  "status": "likely",
+  "evidence": [
+   "mail provider: other",
+   "catch-all domain: the server accepts any address, so none can be confirmed",
+   "guess uses the most common pattern among verified founders (32 of 33 use 'first')"
+  ],
+  "pattern": "first"
+ },
+ "ninjacart-thirukumaran": {
+  "address": "t***@ninjacart.com",
+  "status": "verified",
+  "evidence": [
+   "mail provider: google",
+   "server confirmed the mailbox exists (not a catch-all domain)"
+  ],
+  "pattern": "first"
+ }
+}

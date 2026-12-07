@@ -1,0 +1,905 @@
+[
+ {
+  "id": "razorpay",
+  "name": "Razorpay",
+  "domain": "razorpay.com",
+  "tags": [
+   "fintech",
+   "saas"
+  ],
+  "desc": "Payments and banking stack for Indian businesses.",
+  "founders": [
+   {
+    "id": "razorpay-harshil",
+    "name": "Harshil Mathur",
+    "role": "Co-founder & CEO",
+    "colleges": [
+     "IIT Roorkee"
+    ],
+    "pastCompanies": [
+     "Schlumberger"
+    ],
+    "sources": [
+     "https://business-standard.com/article/companies/spin-off-or-pivot-what-lies-beneath-razorpay-s-foray-into-lending-119070700629_1.html",
+     "https://yourstory.com/2019/07/mavericks-harshil-mathur-startup-razorpay",
+     "https://ycombinator.com/companies/razorpay"
+    ]
+   },
+   {
+    "id": "razorpay-shashank",
+    "name": "Shashank Kumar",
+    "role": "Co-founder & MD",
+    "colleges": [
+     "IIT Roorkee"
+    ],
+    "pastCompanies": [
+     "Microsoft"
+    ],
+    "sources": [
+     "https://yourstory.com/author/shashankkumar",
+     "https://yourstory.com/2019/07/techie-tuesday-razorpay-shashank-kumar-payments-startups",
+     "https://business-standard.com/article/companies/spin-off-or-pivot-what-lies-beneath-razorpay-s-foray-into-lending-119070700629_1.html"
+    ]
+   }
+  ],
+  "sourced": true
+ },
+ {
+  "id": "zerodha",
+  "name": "Zerodha",
+  "domain": "zerodha.com",
+  "tags": [
+   "fintech"
+  ],
+  "desc": "Retail stockbroking and investing platform.",
+  "founders": [
+   {
+    "id": "zerodha-nithin",
+    "name": "Nithin Kamath",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   },
+   {
+    "id": "zerodha-nikhil",
+    "name": "Nikhil Kamath",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ],
+  "sourced": false
+ },
+ {
+  "id": "groww",
+  "name": "Groww",
+  "domain": "groww.in",
+  "tags": [
+   "fintech"
+  ],
+  "desc": "Investing platform for stocks and mutual funds.",
+  "founders": [
+   {
+    "id": "groww-lalit",
+    "name": "Lalit Keshre",
+    "role": "Co-founder & CEO",
+    "colleges": [
+     "IIT Bombay"
+    ],
+    "pastCompanies": [
+     "Flipkart",
+     "Eduflix",
+     "Ittiam Systems"
+    ],
+    "sources": [
+     "https://yourstory.com/2020/01/turning-point-y-combinator-groww-flipkart-mafia",
+     "https://groww.in/blog/about-groww-founders-journey-investors-and-more"
+    ]
+   },
+   {
+    "id": "groww-harsh",
+    "name": "Harsh Jain",
+    "role": "Co-founder & COO",
+    "colleges": [
+     "IIT Delhi",
+     "UCLA Anderson"
+    ],
+    "pastCompanies": [
+     "Flipkart"
+    ],
+    "sources": [
+     "https://groww.in/blog/about-groww-founders-journey-investors-and-more",
+     "https://businessworld.in/article/the-four-at-groww-are-wooing-first-time-retail-investors-with-zero-commission-investment-products-153769"
+    ]
+   },
+   {
+    "id": "groww-neeraj",
+    "name": "Neeraj Singh",
+    "role": "Co-founder & CTO",
+    "colleges": [
+     "ITM Gwalior"
+    ],
+    "pastCompanies": [
+     "Flipkart"
+    ],
+    "sources": [
+     "https://groww.in/blog/about-groww-founders-journey-investors-and-more"
+    ]
+   },
+   {
+    "id": "groww-ishan",
+    "name": "Ishan Bansal",
+    "role": "Co-founder & CFO",
+    "colleges": [
+     "BITS Pilani",
+     "XLRI"
+    ],
+    "pastCompanies": [
+     "Flipkart",
+     "Naspers",
+     "ICICI"
+    ],
+    "sources": [
+     "https://groww.in/blog/about-groww-founders-journey-investors-and-more",
+     "https://wellfound.com/company/groww-1/people"
+    ]
+   }
+  ],
+  "sourced": true
+ },
+ {
+  "id": "juspay",
+  "name": "Juspay",
+  "domain": "juspay.in",
+  "tags": [
+   "fintech",
+   "infra"
+  ],
+  "desc": "Payments infrastructure and orchestration.",
+  "founders": [
+   {
+    "id": "juspay-vimal",
+    "name": "Vimal Kumar",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   },
+   {
+    "id": "juspay-sheetal",
+    "name": "Sheetal Lalwani",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ],
+  "sourced": false
+ },
+ {
+  "id": "cashfree",
+  "name": "Cashfree Payments",
+  "domain": "cashfree.com",
+  "tags": [
+   "fintech",
+   "devtools"
+  ],
+  "desc": "Payment and payout APIs for businesses.",
+  "founders": [
+   {
+    "id": "cashfree-akash",
+    "name": "Akash Sinha",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   },
+   {
+    "id": "cashfree-reeju",
+    "name": "Reeju Datta",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ],
+  "sourced": false
+ },
+ {
+  "id": "smallcase",
+  "name": "smallcase",
+  "domain": "smallcase.com",
+  "tags": [
+   "fintech"
+  ],
+  "desc": "Thematic investing products and portfolios.",
+  "founders": [
+   {
+    "id": "smallcase-vasanth",
+    "name": "Vasanth Kamath",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   },
+   {
+    "id": "smallcase-rohan",
+    "name": "Rohan Gupta",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ],
+  "sourced": false
+ },
+ {
+  "id": "hasura",
+  "name": "Hasura",
+  "domain": "hasura.io",
+  "tags": [
+   "devtools",
+   "data"
+  ],
+  "desc": "Data-access and API tooling for developers; the CEO now also leads PromptQL.",
+  "founders": [
+   {
+    "id": "hasura-tanmai",
+    "name": "Tanmai Gopal",
+    "role": "Co-founder & CEO",
+    "colleges": [
+     "IIT Madras"
+    ],
+    "pastCompanies": [
+     "34 Cross"
+    ],
+    "sources": [
+     "https://acr.iitm.ac.in/shri-tanmai-gopal-dd-cs-12-head-engineering-co-founder-hasura-core-tech-startup",
+     "https://analyticsindiamag.com/ai-features/why-hasuras-entry-into-the-unicorn-is-a-major-milestone-for-indias-open-source-ecosystem"
+    ]
+   },
+   {
+    "id": "hasura-rajoshi",
+    "name": "Rajoshi Ghosh",
+    "role": "Co-founder",
+    "colleges": [
+     "National University of Singapore"
+    ],
+    "pastCompanies": [
+     "Gartner",
+     "34 Cross"
+    ],
+    "sources": [
+     "https://analyticsindiamag.com/ai-features/why-hasuras-entry-into-the-unicorn-is-a-major-milestone-for-indias-open-source-ecosystem",
+     "https://yourstory.com/2016/10/hasura-tech30"
+    ]
+   }
+  ],
+  "sourced": true
+ },
+ {
+  "id": "atlan",
+  "name": "Atlan",
+  "domain": "atlan.com",
+  "tags": [
+   "data",
+   "saas"
+  ],
+  "desc": "Data catalog and collaboration workspace for data teams.",
+  "founders": [
+   {
+    "id": "atlan-prukalpa",
+    "name": "Prukalpa Sankar",
+    "role": "Co-founder & Co-CEO",
+    "colleges": [
+     "Nanyang Technological University"
+    ],
+    "pastCompanies": [
+     "SocialCops"
+    ],
+    "sources": [
+     "https://atlan.com/authors/prukalpa-sankar/",
+     "https://www.ntu.edu.sg/alumni/alumni-stories-news/detail/prukalpa-sankar-atlan-ntu"
+    ]
+   },
+   {
+    "id": "atlan-varun",
+    "name": "Varun Banka",
+    "role": "Co-founder & Co-CEO",
+    "colleges": [
+     "Nanyang Technological University"
+    ],
+    "pastCompanies": [
+     "SocialCops"
+    ],
+    "sources": [
+     "https://www.ntu.edu.sg/alumni/alumni-stories-news/detail/ntu-bus-ride-led-to-global-data-company",
+     "https://inc42.com/buzz/data-collaboration-platform-atlan-bags-16-mn-in-series-a/"
+    ]
+   }
+  ],
+  "sourced": true
+ },
+ {
+  "id": "sarvam",
+  "name": "Sarvam AI",
+  "domain": "sarvam.ai",
+  "tags": [
+   "ai"
+  ],
+  "desc": "AI models and products for Indian languages.",
+  "founders": [
+   {
+    "id": "sarvam-vivek",
+    "name": "Vivek Raghavan",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   },
+   {
+    "id": "sarvam-pratyush",
+    "name": "Pratyush Kumar",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ],
+  "sourced": false
+ },
+ {
+  "id": "scaler",
+  "name": "Scaler",
+  "domain": "scaler.com",
+  "tags": [
+   "edtech"
+  ],
+  "desc": "Tech education and upskilling, built on the earlier InterviewBit.",
+  "founders": [
+   {
+    "id": "scaler-anshuman",
+    "name": "Anshuman Singh",
+    "role": "Co-founder",
+    "colleges": [
+     "IIIT Hyderabad"
+    ],
+    "pastCompanies": [
+     "Facebook",
+     "Directi"
+    ],
+    "sources": [
+     "https://blogs.iiit.ac.in/scaler/",
+     "https://www.scaler.com/about",
+     "https://www.entrepreneurindia.com/techshow/2024/?p=6737"
+    ]
+   },
+   {
+    "id": "scaler-abhimanyu",
+    "name": "Abhimanyu Saxena",
+    "role": "Co-founder",
+    "colleges": [
+     "IIIT Hyderabad"
+    ],
+    "pastCompanies": [
+     "Fab.com",
+     "Progress Software"
+    ],
+    "sources": [
+     "https://blogs.iiit.ac.in/scaler/",
+     "https://www.scaler.com/about",
+     "https://startuptalky.com/scaler-success-story/"
+    ]
+   }
+  ],
+  "sourced": true
+ },
+ {
+  "id": "apna",
+  "name": "apna",
+  "domain": "apna.co",
+  "tags": [
+   "hiring"
+  ],
+  "desc": "Jobs and professional networking platform.",
+  "founders": [
+   {
+    "id": "apna-nirmit",
+    "name": "Nirmit Parikh",
+    "role": "Founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ],
+  "sourced": false
+ },
+ {
+  "id": "pixxel",
+  "name": "Pixxel",
+  "domain": "pixxel.space",
+  "tags": [
+   "deeptech",
+   "data"
+  ],
+  "desc": "Earth-observation satellites with hyperspectral imaging.",
+  "sourced": false,
+  "founders": [
+   {
+    "id": "pixxel-awais",
+    "name": "Awais Ahmed",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   },
+   {
+    "id": "pixxel-kshitij",
+    "name": "Kshitij Khandelwal",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "skyroot",
+  "name": "Skyroot Aerospace",
+  "domain": "skyroot.in",
+  "tags": [
+   "deeptech"
+  ],
+  "desc": "Private launch vehicles for small satellites.",
+  "sourced": false,
+  "founders": [
+   {
+    "id": "skyroot-pawan",
+    "name": "Pawan Kumar Chandana",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   },
+   {
+    "id": "skyroot-naga",
+    "name": "Naga Bharath Daka",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "agnikul",
+  "name": "Agnikul Cosmos",
+  "domain": "agnikul.in",
+  "tags": [
+   "deeptech"
+  ],
+  "desc": "Small-satellite launch vehicles with 3D-printed engines.",
+  "sourced": false,
+  "founders": [
+   {
+    "id": "agnikul-srinath",
+    "name": "Srinath Ravichandran",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   },
+   {
+    "id": "agnikul-moin",
+    "name": "Moin SPM",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "ather",
+  "name": "Ather Energy",
+  "domain": "atherenergy.com",
+  "tags": [
+   "mobility",
+   "deeptech"
+  ],
+  "desc": "Electric scooters and a fast-charging network.",
+  "sourced": false,
+  "founders": [
+   {
+    "id": "ather-tarun",
+    "name": "Tarun Mehta",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   },
+   {
+    "id": "ather-swapnil",
+    "name": "Swapnil Jain",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "log9",
+  "name": "Log9 Materials",
+  "domain": "log9materials.com",
+  "tags": [
+   "climate",
+   "deeptech"
+  ],
+  "desc": "Battery and energy-storage technology.",
+  "sourced": false,
+  "founders": [
+   {
+    "id": "log9-akshay",
+    "name": "Akshay Singhal",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   },
+   {
+    "id": "log9-pankaj",
+    "name": "Pankaj Sharma",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "innovaccer",
+  "name": "Innovaccer",
+  "domain": "innovaccer.com",
+  "tags": [
+   "healthtech",
+   "data"
+  ],
+  "desc": "Healthcare data and AI platform.",
+  "sourced": false,
+  "founders": [
+   {
+    "id": "innovaccer-abhinav",
+    "name": "Abhinav Shashank",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   },
+   {
+    "id": "innovaccer-kanav",
+    "name": "Kanav Hasija",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   },
+   {
+    "id": "innovaccer-sandeep",
+    "name": "Sandeep Gupta",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "pristyn",
+  "name": "Pristyn Care",
+  "domain": "pristyncare.com",
+  "tags": [
+   "healthtech"
+  ],
+  "desc": "Surgical care and clinic network.",
+  "sourced": false,
+  "founders": [
+   {
+    "id": "pristyn-harsimarbir",
+    "name": "Harsimarbir Singh",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   },
+   {
+    "id": "pristyn-garima",
+    "name": "Garima Sawhney",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   },
+   {
+    "id": "pristyn-vaibhav",
+    "name": "Vaibhav Kapoor",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "pw",
+  "name": "Physics Wallah",
+  "domain": "pw.live",
+  "tags": [
+   "edtech"
+  ],
+  "desc": "Exam preparation and learning platform.",
+  "sourced": false,
+  "founders": [
+   {
+    "id": "pw-alakh",
+    "name": "Alakh Pandey",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   },
+   {
+    "id": "pw-prateek",
+    "name": "Prateek Maheshwari",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "cuemath",
+  "name": "Cuemath",
+  "domain": "cuemath.com",
+  "tags": [
+   "edtech"
+  ],
+  "desc": "Online maths learning for children.",
+  "sourced": false,
+  "founders": [
+   {
+    "id": "cuemath-manan",
+    "name": "Manan Khurma",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "internshala",
+  "name": "Internshala",
+  "domain": "internshala.com",
+  "tags": [
+   "hiring",
+   "edtech"
+  ],
+  "desc": "Internships and early-career jobs for students.",
+  "sourced": false,
+  "founders": [
+   {
+    "id": "internshala-sarvesh",
+    "name": "Sarvesh Agrawal",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "zepto",
+  "name": "Zepto",
+  "domain": "zeptonow.com",
+  "tags": [
+   "consumer"
+  ],
+  "desc": "Quick-commerce grocery delivery.",
+  "sourced": false,
+  "founders": [
+   {
+    "id": "zepto-aadit",
+    "name": "Aadit Palicha",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   },
+   {
+    "id": "zepto-kaivalya",
+    "name": "Kaivalya Vohra",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "meesho",
+  "name": "Meesho",
+  "domain": "meesho.com",
+  "tags": [
+   "consumer"
+  ],
+  "desc": "Online marketplace for small sellers and resellers.",
+  "sourced": false,
+  "founders": [
+   {
+    "id": "meesho-vidit",
+    "name": "Vidit Aatrey",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   },
+   {
+    "id": "meesho-sanjeev",
+    "name": "Sanjeev Barnwal",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "wholetruth",
+  "name": "The Whole Truth",
+  "domain": "thewholetruthfoods.com",
+  "tags": [
+   "consumer"
+  ],
+  "desc": "Packaged food brand built around clean labels.",
+  "sourced": false,
+  "founders": [
+   {
+    "id": "wholetruth-shashank",
+    "name": "Shashank Mehta",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "wakefit",
+  "name": "Wakefit",
+  "domain": "wakefit.co",
+  "tags": [
+   "consumer"
+  ],
+  "desc": "Mattresses and home furnishing brand.",
+  "sourced": false,
+  "founders": [
+   {
+    "id": "wakefit-ankit",
+    "name": "Ankit Garg",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   },
+   {
+    "id": "wakefit-chaitanya",
+    "name": "Chaitanya Ramalingegowda",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "licious",
+  "name": "Licious",
+  "domain": "licious.in",
+  "tags": [
+   "consumer"
+  ],
+  "desc": "Meat and seafood delivery brand.",
+  "sourced": false,
+  "founders": [
+   {
+    "id": "licious-abhay",
+    "name": "Abhay Hanjura",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   },
+   {
+    "id": "licious-vivek",
+    "name": "Vivek Gupta",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "mamaearth",
+  "name": "Mamaearth",
+  "domain": "mamaearth.in",
+  "tags": [
+   "consumer"
+  ],
+  "desc": "Personal-care brand.",
+  "sourced": false,
+  "founders": [
+   {
+    "id": "mamaearth-varun",
+    "name": "Varun Alagh",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   },
+   {
+    "id": "mamaearth-ghazal",
+    "name": "Ghazal Alagh",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "lenskart",
+  "name": "Lenskart",
+  "domain": "lenskart.com",
+  "tags": [
+   "consumer"
+  ],
+  "desc": "Eyewear retail, online and in stores.",
+  "sourced": false,
+  "founders": [
+   {
+    "id": "lenskart-peyush",
+    "name": "Peyush Bansal",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "ninjacart",
+  "name": "Ninjacart",
+  "domain": "ninjacart.com",
+  "tags": [
+   "infra",
+   "climate"
+  ],
+  "desc": "Fresh-produce supply chain between farms and retailers.",
+  "sourced": false,
+  "founders": [
+   {
+    "id": "ninjacart-thirukumaran",
+    "name": "Thirukumaran Nagarajan",
+    "role": "Co-founder",
+    "colleges": [],
+    "pastCompanies": [],
+    "sources": []
+   }
+  ]
+ }
+]

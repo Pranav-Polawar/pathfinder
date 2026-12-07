@@ -1,0 +1,6 @@
+node_modules
+.next
+.env*
+*.pdf
+__pycache__
+data/emails.private.json
